@@ -41,6 +41,10 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="wrap py-5 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-ink-300">
           <p>© {new Date().getFullYear()} Impulso Digital. Todos los derechos reservados.</p>
+          <p className="flex items-center gap-5">
+            <Link href="/privacidad" className="hover:text-brand-400 transition-colors">Política de Privacidad</Link>
+            <Link href="/terminos" className="hover:text-brand-400 transition-colors">Términos y Condiciones</Link>
+          </p>
           <p>Hecho para empresas que crecen con método.</p>
         </div>
       </div>
