@@ -21,7 +21,10 @@ export default function TerminosPage() {
       <p>
         Impulso Digital ofrece servicios de marketing digital, gestión de campañas publicitarias,
         desarrollo web y automatización, junto con una plataforma web de visualización de métricas y
-        reportes destinada exclusivamente a sus clientes y equipo interno.
+        reportes destinada exclusivamente a sus clientes y equipo interno. A través de esa misma
+        plataforma, el equipo de Impulso Digital puede además administrar las campañas
+        publicitarias y la configuración de medición (conversiones, eventos y etiquetas) de los
+        clientes que contrataron el servicio de gestión.
       </p>
 
       <h2>2. Acceso y uso de la plataforma</h2>
@@ -29,6 +32,11 @@ export default function TerminosPage() {
         <li>
           El acceso al panel de reportes es personal, intransferible y está limitado a las cuentas
           autorizadas por Impulso Digital.
+        </li>
+        <li>
+          Los usuarios de clientes acceden al panel en modo consulta. Las funciones que modifican
+          campañas, conversiones o etiquetas están reservadas al equipo de Impulso Digital, y cada
+          cambio se revisa y confirma antes de aplicarse y queda registrado.
         </li>
         <li>
           El usuario es responsable de mantener la confidencialidad de sus credenciales de inicio de
@@ -43,7 +51,7 @@ export default function TerminosPage() {
       <h2>3. Integración con servicios de terceros</h2>
       <p>
         La plataforma se conecta mediante APIs oficiales a servicios de terceros (incluyendo Google
-        Ads, Google Analytics y Meta Ads). Impulso Digital no es responsable por interrupciones,
+        Ads, Google Analytics, Google Tag Manager y Meta Ads). Impulso Digital no es responsable por interrupciones,
         cambios de políticas, límites de cuota o demoras en la disponibilidad de datos originadas
         directamente en dichas plataformas externas.
       </p>

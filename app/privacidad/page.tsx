@@ -28,9 +28,11 @@ export default function PrivacidadPage() {
         <li>
           <strong>Datos de plataformas publicitarias y analítica (APIs):</strong> Previa
           autorización expresa, accedemos mediante APIs oficiales (como Google Ads API, Google
-          Analytics Data API y Meta Marketing API) a métricas de rendimiento publicitario y web,
-          incluyendo impresiones, clics, costos, conversiones, estructura de campañas, anuncios y
-          estadísticas de tráfico.
+          Analytics Data API, Google Analytics Admin API, Google Tag Manager API y Meta Marketing
+          API) a métricas de rendimiento publicitario y web, incluyendo impresiones, clics, costos,
+          conversiones, estructura de campañas, anuncios y estadísticas de tráfico, así como a la
+          configuración de medición de cada cuenta (acciones de conversión, eventos clave y
+          etiquetas).
         </li>
       </ul>
 
@@ -46,6 +48,18 @@ export default function PrivacidadPage() {
         <li>
           Administrar, crear y optimizar campañas publicitarias en nombre de los clientes que
           contrataron nuestros servicios de gestión.
+        </li>
+        <li>
+          Crear, modificar y verificar la configuración de medición (acciones de conversión de
+          Google Ads, eventos clave de Google Analytics y etiquetas, activadores y variables de
+          Google Tag Manager) de las cuentas de los clientes que contrataron nuestros servicios de
+          gestión.
+        </li>
+        <li>
+          Aplicar los cambios anteriores únicamente a través del personal autorizado de Impulso
+          Digital, que revisa y confirma cada modificación antes de ejecutarla, incluso cuando fue
+          sugerida por una herramienta de inteligencia artificial. Los clientes acceden al panel
+          solo en modo consulta.
         </li>
         <li>Brindar soporte técnico y comunicarnos respecto al servicio contratado.</li>
       </ul>
