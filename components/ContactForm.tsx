@@ -36,6 +36,21 @@ export function ContactForm({
       service,
     };
 
+    // Copia a la API propia de formularios (apimails). No frena el envío principal.
+    const copia = new FormData();
+    copia.append("form_id", "impulso_digital_contacto");
+    copia.append("Nombre", payload.name);
+    copia.append("email", payload.email);
+    copia.append("Teléfono", payload.phone);
+    copia.append("Empresa", payload.company);
+    copia.append("Servicio", service);
+    copia.append("Mensaje", payload.message);
+    fetch("https://apimails.gestion-ia.com.ar/api/v1/submit", {
+      method: "POST",
+      body: copia,
+      keepalive: true,
+    }).catch(() => {});
+
     try {
       const res = await fetch("/api/contact", {
         method: "POST",
