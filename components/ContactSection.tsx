@@ -14,16 +14,11 @@ export function ContactSection({
 }: ContactSectionProps) {
   return (
     <section id="contacto" className="section relative overflow-hidden bg-brand-50 border-y border-ink-100">
-      <div className="absolute inset-0 -z-10">
-        <div className="absolute -top-40 left-1/4 w-96 h-96 bg-brand-100/50 rounded-full blur-3xl" />
-        <div className="absolute -bottom-40 right-1/4 w-96 h-96 bg-accent-400/10 rounded-full blur-3xl" />
-      </div>
-
       <div className="wrap relative grid md:grid-cols-2 gap-12 lg:gap-20 items-start">
         {/* Left: contact info */}
         <div>
           <p className="eyebrow !text-brand-600">Contacto directo</p>
-          <h2 className="display text-3xl md:text-5xl mt-5 mb-6 text-ink-900 leading-[1.05]">
+          <h2 className="display text-3xl md:text-[2.5rem] mt-5 mb-6 text-ink-900 leading-[1.05]">
             {title || "Contanos qué necesitás resolver."}
           </h2>
           <p className="text-lg text-ink-500 leading-relaxed mb-10 max-w-md">

@@ -115,19 +115,19 @@ export default function SitiosWebPage() {
                   </li>
                 ))}
               </ul>
-              <a href="https://wa.me/5491157482035" className="mt-8 flex items-center justify-center w-full px-5 py-3 rounded-full bg-brand-500 text-white font-medium hover:bg-brand-600 transition-colors">
+              <a href="https://wa.me/5491157482035" className="mt-8 flex items-center justify-center w-full px-5 py-3 rounded-full bg-ink-900 text-white font-medium hover:bg-ink-700 transition-colors">
                 Consultar por WhatsApp
               </a>
             </div>
 
-            <div className="p-8 md:p-10 rounded-3xl bg-brand-500 text-white border border-brand-500">
+            <div className="p-8 md:p-10 rounded-3xl bg-ink-900 text-white border border-ink-900">
               <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-white/10 text-white mb-5">
                 <Sparkles size={22} />
               </div>
               <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
                 <h3 className="display text-2xl text-white">Sitio institucional</h3>
               </div>
-              <p className="text-blue-100 mb-6 leading-relaxed">
+              <p className="text-ink-200 mb-6 leading-relaxed">
                 Múltiples páginas para empresas que necesitan presentar
                 servicios, equipo y casos de éxito en una estructura ordenada.
               </p>
@@ -139,7 +139,7 @@ export default function SitiosWebPage() {
                   </li>
                 ))}
               </ul>
-              <a href="https://wa.me/5491157482035" target="_blank" rel="noopener noreferrer" className="mt-8 flex items-center justify-center w-full px-5 py-3 rounded-full bg-white text-brand-500 font-medium hover:bg-white/90 transition-colors">
+              <a href="https://wa.me/5491157482035" target="_blank" rel="noopener noreferrer" className="mt-8 flex items-center justify-center w-full px-5 py-3 rounded-full bg-white text-ink-900 font-medium hover:bg-white/90 transition-colors">
                 Consultar por WhatsApp
               </a>
             </div>
@@ -182,7 +182,7 @@ export default function SitiosWebPage() {
               ]}
             />
             <div className="mt-10">
-              <a href="https://wa.me/5491157482035" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-brand-500 text-white font-medium hover:bg-brand-600 transition-colors">
+              <a href="https://wa.me/5491157482035" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-ink-900 text-white font-medium hover:bg-ink-700 transition-colors">
                 Consultar por WhatsApp
               </a>
             </div>

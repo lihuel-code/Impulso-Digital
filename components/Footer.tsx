@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import { Logo } from "./Logo";
 import { Mail, Phone, MapPin } from "lucide-react";
 
 export function Footer() {
@@ -8,7 +8,7 @@ export function Footer() {
       <div className="wrap py-16 grid md:grid-cols-4 gap-10">
         <div className="md:col-span-2">
           <div className="flex items-center mb-5">
-            <Image src="/logo.png" alt="Impulso Digital" width={180} height={40} className="h-10 w-auto bg-white px-2 py-1.5 rounded-lg" />
+            <Logo className="text-white" />
           </div>
           <p className="text-ink-200 max-w-md leading-relaxed">
             Sistemas de generación de clientes para empresas de servicios. 

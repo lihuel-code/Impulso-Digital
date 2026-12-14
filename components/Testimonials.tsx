@@ -46,7 +46,7 @@ export function Testimonials({
         <div className="flex items-end justify-between flex-wrap gap-6 mb-12">
           <div className="max-w-xl">
             <p className="eyebrow">Testimonios</p>
-            <h2 className="display text-3xl md:text-5xl mt-4 text-ink-900">
+            <h2 className="display text-3xl md:text-[2.5rem] mt-4 text-ink-900">
               Lo que dicen quienes ya confían en nosotros.
             </h2>
           </div>
@@ -71,7 +71,7 @@ export function Testimonials({
                 &ldquo;{t.quote}&rdquo;
               </p>
               <div className="flex items-center gap-3 pt-5 border-t border-ink-100">
-                <div className="flex items-center justify-center w-11 h-11 rounded-full bg-gradient-to-br from-brand-500 to-brand-700 text-white font-display font-semibold text-sm">
+                <div className="flex items-center justify-center w-11 h-11 rounded-full bg-ink-900 text-white font-display font-semibold text-sm">
                   {t.initials}
                 </div>
                 <div>

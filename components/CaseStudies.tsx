@@ -38,7 +38,7 @@ export function CaseStudies({ items = DEFAULT_CASES }: { items?: Case[] }) {
       <div className="wrap">
         <div className="max-w-2xl mb-12">
           <p className="eyebrow">Casos de éxito</p>
-          <h2 className="display text-3xl md:text-5xl mt-4 text-ink-900">
+          <h2 className="display text-3xl md:text-[2.5rem] mt-4 text-ink-900">
             Resultados que se pueden medir.
           </h2>
           <p className="mt-5 text-lg text-ink-500 leading-relaxed">
@@ -51,7 +51,7 @@ export function CaseStudies({ items = DEFAULT_CASES }: { items?: Case[] }) {
           {items.map((c, i) => (
             <article
               key={i}
-              className="group relative p-8 md:p-10 rounded-3xl bg-gradient-to-br from-ink-50 to-white border border-ink-100 hover:border-brand-200 transition-all"
+              className="group relative p-8 md:p-10 rounded-3xl bg-ink-50 border border-ink-100 hover:border-brand-200 transition-all"
             >
               {/* Floating tag */}
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white border border-ink-100 mb-6">
@@ -82,7 +82,7 @@ export function CaseStudies({ items = DEFAULT_CASES }: { items?: Case[] }) {
           ))}
         </div>
 
-        <p className="mt-8 text-xs text-ink-400 italic">
+        <p className="mt-8 text-xs text-ink-400">
           Resultados representativos. Cada caso varía según industria, ticket y mercado.
         </p>
       </div>

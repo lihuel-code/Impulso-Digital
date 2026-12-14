@@ -1,5 +1,6 @@
 import { Button } from "./Button";
 import { ContactForm } from "./ContactForm";
+import { Rings } from "./Rings";
 import { LucideIcon } from "lucide-react";
 import { ReactNode } from "react";
 
@@ -23,20 +24,8 @@ export function ServiceHero({
   ctaSecondary = { label: "Cómo funciona", href: "#proceso" },
 }: ServiceHeroProps) {
   return (
-    <section className="relative pt-12 md:pt-16 pb-20 overflow-hidden">
-      {/* Background video */}
-      <video
-        autoPlay
-        loop
-        muted
-        playsInline
-        className="absolute inset-0 w-full h-full object-cover opacity-[0.06] pointer-events-none -z-10"
-        src="/hero-bg.mp4"
-      />
-
-      {/* Background effects */}
-      <div className="absolute inset-0 bg-radial-fade pointer-events-none" />
-      <div className="absolute inset-x-0 top-0 h-[500px] bg-faint-grid opacity-50 pointer-events-none [mask-image:linear-gradient(to_bottom,black,transparent)]" />
+    <section className="relative pt-12 md:pt-16 pb-20 overflow-hidden bg-ink-50">
+      <Rings className="absolute -right-32 -top-24 w-[560px] h-[560px] text-ink-900/10 pointer-events-none" />
 
       <div className="relative max-w-[1400px] mx-auto px-6">
         <div className="grid lg:grid-cols-[3fr_2fr] gap-10 lg:gap-16 items-start">
@@ -75,7 +64,7 @@ export function ServiceHero({
 
           {/* Right: inline contact form */}
           <div className="relative lg:mt-4">
-            <div className="bg-white/80 backdrop-blur-xl rounded-3xl shadow-card border border-ink-100 p-7 md:p-8">
+            <div className="bg-white rounded-3xl shadow-card border border-ink-100 p-7 md:p-8">
               <ContactForm
                 service={service}
                 title="Pedir propuesta"

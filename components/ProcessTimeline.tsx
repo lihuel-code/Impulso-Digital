@@ -12,7 +12,7 @@ export function ProcessTimeline({ steps }: ProcessTimelineProps) {
   return (
     <ol className="relative space-y-8 md:space-y-10">
       {/* Vertical line for desktop */}
-      <div className="hidden md:block absolute left-[18px] top-2 bottom-2 w-px bg-gradient-to-b from-brand-300 via-brand-200 to-transparent" />
+      <div className="hidden md:block absolute left-[18px] top-2 bottom-2 w-px bg-ink-100" />
 
       {steps.map((step, i) => (
         <li key={i} className="relative flex gap-5 md:gap-7">
@@ -29,7 +29,7 @@ export function ProcessTimeline({ steps }: ProcessTimelineProps) {
                 {step.title}
               </h3>
               {step.duration && (
-                <span className="text-xs font-mono text-ink-400 uppercase tracking-wider">
+                <span className="text-xs text-ink-400 uppercase tracking-wider">
                   · {step.duration}
                 </span>
               )}

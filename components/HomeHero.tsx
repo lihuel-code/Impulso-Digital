@@ -1,22 +1,11 @@
 import { Button } from "./Button";
+import { Rings } from "./Rings";
 import { Search, ArrowRight, Sparkles } from "lucide-react";
 
 export function HomeHero() {
   return (
-    <section className="relative pt-16 md:pt-24 pb-20 md:pb-28 overflow-hidden isolate">
-      {/* Background Video (Subtle Loop) */}
-      <video
-        autoPlay
-        loop
-        muted
-        playsInline
-        className="absolute inset-0 w-full h-full object-cover opacity-[0.12] pointer-events-none -z-10"
-        src="/hero-bg.mp4"
-      />
-
-      {/* Background atmospherics */}
-      <div className="absolute inset-0 bg-radial-fade pointer-events-none" />
-      <div className="absolute inset-x-0 top-0 h-[600px] bg-faint-grid opacity-50 pointer-events-none [mask-image:linear-gradient(to_bottom,black,transparent)]" />
+    <section className="relative pt-16 md:pt-24 pb-20 md:pb-28 overflow-hidden isolate bg-ink-50">
+      <Rings className="absolute -right-24 top-10 w-[520px] h-[520px] text-ink-900/15 pointer-events-none hidden md:block" />
 
       <div className="wrap relative">
         <div className="reveal max-w-4xl">
@@ -32,12 +21,12 @@ export function HomeHero() {
           </div>
 
           {/* Display headline */}
-          <h1 className="display text-[2.5rem] sm:text-6xl md:text-7xl text-ink-900 leading-[1.02] tracking-tight mb-7">
+          <h1 className="display text-[2.5rem] sm:text-5xl md:text-6xl text-ink-900 leading-[1.02] tracking-tight mb-7">
             Convertimos tu negocio<br />
             en un{" "}
             <span className="relative inline-block">
               <span className="relative z-10">imán de clientes</span>
-              <span className="absolute bottom-1.5 left-0 right-0 h-3 md:h-4 bg-accent-100/80 -z-0 -skew-x-3" />
+              <span className="absolute bottom-1.5 left-0 right-0 h-3 md:h-4 bg-brand-50 -z-0 -skew-x-3" />
             </span>
             <span className="text-brand-500">.</span>
           </h1>
@@ -78,7 +67,7 @@ export function HomeHero() {
 
             {/* Result chips */}
             <div className="mt-3 grid grid-cols-3 gap-2 md:gap-3 text-center">
-              <div className="px-3 py-3 md:py-4 rounded-xl bg-ink-50 border border-ink-100 text-xs md:text-sm">
+              <div className="px-3 py-3 md:py-4 rounded-xl bg-white border border-ink-100 text-xs md:text-sm">
                 <p className="text-ink-400 mb-1 text-[10px] md:text-xs uppercase tracking-wider">01. Aparece</p>
                 <p className="font-semibold text-ink-900">tu anuncio</p>
               </div>
@@ -87,7 +76,7 @@ export function HomeHero() {
                 <p className="font-semibold text-ink-900">tu landing</p>
               </div>
               <div className="px-3 py-3 md:py-4 rounded-xl bg-ink-900 border border-ink-900 text-xs md:text-sm">
-                <p className="text-accent-400 mb-1 text-[10px] md:text-xs uppercase tracking-wider font-semibold">03. Se convierten</p>
+                <p className="text-brand-300 mb-1 text-[10px] md:text-xs uppercase tracking-wider font-semibold">03. Se convierten</p>
                 <p className="font-semibold text-white">en clientes</p>
               </div>
             </div>

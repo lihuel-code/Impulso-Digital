@@ -23,7 +23,7 @@ export function SectionHeader({
         </p>
       )}
       <h2
-        className={`display text-3xl md:text-5xl mt-4 ${
+        className={`display text-3xl md:text-[2.5rem] mt-4 ${
           invert ? "text-white" : "text-ink-900"
         }`}
       >

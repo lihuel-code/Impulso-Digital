@@ -10,9 +10,7 @@ export const metadata = {
 export default function PortfolioPage() {
   return (
     <>
-      <section className="relative pt-24 md:pt-32 pb-16 overflow-hidden">
-        <div className="absolute inset-0 bg-radial-fade pointer-events-none" />
-        <div className="absolute inset-x-0 top-0 h-[400px] bg-faint-grid opacity-30 pointer-events-none [mask-image:linear-gradient(to_bottom,black,transparent)]" />
+      <section className="relative pt-24 md:pt-32 pb-16 overflow-hidden bg-ink-50">
         
         <div className="wrap relative">
           <SectionHeader

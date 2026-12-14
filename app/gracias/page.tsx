@@ -22,9 +22,7 @@ export default function GraciasPage({ searchParams }: Props) {
   const label = SERVICE_LABELS[service] || "consulta general";
 
   return (
-    <section className="relative min-h-[80vh] flex items-center pt-20 pb-32 overflow-hidden">
-      <div className="absolute inset-0 bg-radial-fade pointer-events-none" />
-      <div className="absolute inset-x-0 top-0 h-[400px] bg-faint-grid opacity-50 pointer-events-none [mask-image:linear-gradient(to_bottom,black,transparent)]" />
+    <section className="relative min-h-[80vh] flex items-center pt-20 pb-32 overflow-hidden bg-ink-50">
 
       <div className="wrap relative max-w-2xl">
         <div className="reveal">
@@ -35,7 +33,7 @@ export default function GraciasPage({ searchParams }: Props) {
           <p className="eyebrow">Mensaje recibido</p>
           <h1 className="display text-4xl md:text-6xl text-ink-900 leading-[1.05] tracking-tight mt-5 mb-6">
             Gracias por tu interés en{" "}
-            <span className="text-brand-500 italic">{label}</span>.
+            <span className="text-brand-500">{label}</span>.
           </h1>
           <p className="text-lg text-ink-500 leading-relaxed mb-10 max-w-xl">
             Recibimos tu mensaje. Vamos a estudiar tu situación y responderte

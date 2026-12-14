@@ -12,7 +12,7 @@ export default function HomePage() {
       <HomeHero />
 
       {/* Trust strip */}
-      <section className="border-y border-ink-100 bg-ink-50/40">
+      <section className="border-y border-ink-100 bg-white">
         <div className="wrap py-8 grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 items-center">
           {[
             { icon: ShieldCheck, label: "Procesos transparentes" },
@@ -30,17 +30,6 @@ export default function HomePage() {
 
       {/* Services */}
       <section id="servicios" className="section relative overflow-hidden isolate">
-        {/* Background atmospherics – same vibe as HomeHero */}
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
-          className="absolute inset-0 w-full h-full object-cover opacity-[0.06] pointer-events-none -z-10"
-          src="/hero-bg.mp4"
-        />
-        <div className="absolute inset-0 bg-radial-fade pointer-events-none" />
-        <div className="absolute inset-x-0 top-0 h-[500px] bg-faint-grid opacity-40 pointer-events-none [mask-image:linear-gradient(to_bottom,black,transparent)]" />
 
         <div className="wrap relative">
           <SectionHeader

@@ -1,19 +1,28 @@
-export function Logo({ className = "h-8 w-8" }: { className?: string }) {
+// Logotipo del manual de marca: símbolo de dos diagonales + «impulsodigital».
+// No lleva color propio: hereda currentColor (grafito sobre claro, blanco sobre oscuro).
+export function Logo({ className = "" }: { className?: string }) {
+  return (
+    <span className={`inline-flex items-center gap-2.5 ${className}`}>
+      <LogoMark className="h-[22px] w-auto" />
+      <span className="text-[22px] leading-none tracking-tight">
+        <span className="font-bold">impulso</span>
+        <span className="font-normal">digital</span>
+      </span>
+    </span>
+  );
+}
+
+export function LogoMark({ className = "h-6 w-auto" }: { className?: string }) {
   return (
     <svg
-      viewBox="0 0 32 32"
+      viewBox="0 0 50 30"
       className={className}
-      fill="none"
+      fill="currentColor"
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
     >
-      <rect width="32" height="32" rx="8" className="fill-ink-900" />
-      {/* Ascending bars representing growth */}
-      <rect x="7"  y="18" width="3" height="7"  rx="1" className="fill-white/70" />
-      <rect x="12" y="14" width="3" height="11" rx="1" className="fill-white/85" />
-      <rect x="17" y="9"  width="3" height="16" rx="1" className="fill-white" />
-      {/* Accent dot */}
-      <circle cx="24" cy="9" r="2.2" className="fill-brand-500" />
+      <polygon points="15,0 31,0 16,30 0,30" />
+      <polygon points="34,0 50,0 35,30 19,30" />
     </svg>
   );
 }

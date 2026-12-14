@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import Image from "next/image";
+import { Logo } from "./Logo";
 
 const links = [
   { href: "/google-ads",     label: "Google Ads" },
@@ -26,13 +26,13 @@ export function Header() {
     <header
       className={`sticky top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-white/85 backdrop-blur-md border-b border-ink-100"
-          : "bg-transparent border-b border-transparent"
+          ? "bg-white border-b border-ink-100"
+          : "bg-white border-b border-transparent"
       }`}
     >
       <div className="wrap flex items-center justify-between h-16">
         <Link href="/" className="flex items-center group" aria-label="Impulso Digital">
-          <Image src="/logo.png" alt="Impulso Digital" width={180} height={40} className="h-8 w-auto" priority />
+          <Logo className="text-ink-900" />
         </Link>
 
         <nav className="hidden md:flex items-center gap-8">
@@ -53,7 +53,7 @@ export function Header() {
             href="https://wa.me/5491157482035"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-sm font-medium px-4 py-2 rounded-full bg-brand-500 text-white hover:bg-brand-600 transition-colors"
+            className="inline-flex items-center gap-1.5 text-sm font-medium px-4 py-2 rounded-full bg-ink-900 text-white hover:bg-ink-700 transition-colors"
           >
             Hablemos
           </Link>
@@ -87,7 +87,7 @@ export function Header() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setOpen(false)}
-              className="mt-3 inline-flex items-center justify-center px-4 py-3 rounded-full bg-brand-500 text-white text-sm font-medium"
+              className="mt-3 inline-flex items-center justify-center px-4 py-3 rounded-full bg-ink-900 text-white text-sm font-medium"
             >
               Hablemos
             </Link>

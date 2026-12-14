@@ -3,8 +3,7 @@
 @tailwind utilities;
 
 :root {
-  --font-fraunces: 'Fraunces', 'Georgia', serif;
-  --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-manrope: 'Manrope', system-ui, -apple-system, sans-serif;
 }
 
 html {
@@ -14,7 +13,7 @@ html {
 }
 
 body {
-  font-family: var(--font-inter);
+  font-family: var(--font-manrope);
   background: #ffffff;
   color: theme('colors.ink.900');
   text-rendering: optimizeLegibility;
@@ -34,10 +33,10 @@ body {
   align-items: center;
   gap: 0.5rem;
   font-size: 0.72rem;
-  font-weight: 700;
+  font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.16em;
-  color: theme('colors.brand.500');
+  color: theme('colors.ink.500');
 }
 .eyebrow::before {
   content: "";
@@ -49,11 +48,10 @@ body {
 
 /* Display heading utility */
 .display {
-  font-family: var(--font-fraunces);
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  line-height: 1.05;
-  font-variation-settings: "SOFT" 30, "WONK" 0;
+  font-family: var(--font-manrope);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
 }
 
 /* Section padding */
@@ -64,14 +62,6 @@ body {
 
 /* Container */
 .wrap { max-width: 1200px; margin-left: auto; margin-right: auto; padding-left: 1.5rem; padding-right: 1.5rem; }
-
-/* Subtle dotted/grid background */
-.bg-faint-grid {
-  background-image:
-    linear-gradient(to right, rgba(10,31,68,0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(10,31,68,0.04) 1px, transparent 1px);
-  background-size: 56px 56px;
-}
 
 /* Floating dot motif */
 .dot::before {

@@ -52,8 +52,8 @@ export default function GoogleAdsPage() {
                 El negocio depende de referencias o contactos directos sin un sistema escalable. Cada mes empieza desde cero.
               </p>
             </div>
-            <div className="p-7 md:p-8 rounded-2xl bg-white border-l-4 border-l-accent-400 border-y border-r border-ink-100">
-              <p className="text-xs font-semibold uppercase tracking-wider text-accent-500 mb-3">Invirtiendo sin método</p>
+            <div className="p-7 md:p-8 rounded-2xl bg-white border-l-4 border-l-brand-500 border-y border-r border-ink-100">
+              <p className="text-xs font-semibold uppercase tracking-wider text-brand-600 mb-3">Invirtiendo sin método</p>
               <h3 className="display text-2xl text-ink-900 mb-3">Plata gastada, resultados borrosos</h3>
               <p className="text-ink-500 leading-relaxed">
                 Campañas sin segmentación clara, sin optimización continua y sin medición real de qué generó cada peso.
@@ -96,14 +96,14 @@ export default function GoogleAdsPage() {
             <div className="relative bg-white rounded-3xl border border-ink-100 shadow-card p-6 md:p-8">
               <div className="flex items-center gap-2 mb-6 text-xs text-ink-400">
                 <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
-                <span className="w-2.5 h-2.5 rounded-full bg-accent-400" />
+                <span className="w-2.5 h-2.5 rounded-full bg-yellow-400" />
                 <span className="w-2.5 h-2.5 rounded-full bg-green-400" />
                 <span className="ml-3 truncate">google.com/search</span>
               </div>
               <div className="flex items-center gap-3 px-4 py-3 rounded-full border border-ink-100 mb-6">
                 <Search size={16} className="text-brand-500" />
                 <span className="text-ink-700 text-sm">
-                  servicios profesionales <span className="bg-accent-100 px-1 rounded">cerca mío</span>
+                  servicios profesionales <span className="bg-brand-50 px-1 rounded">cerca mío</span>
                 </span>
               </div>
               <div className="space-y-3">
@@ -189,15 +189,15 @@ export default function GoogleAdsPage() {
             </div>
 
             {/* Plan Scale - featured */}
-            <div className="relative flex flex-col p-8 md:p-10 rounded-3xl bg-brand-500 text-white shadow-card">
-              <div className="absolute -top-3 right-8 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white text-brand-600 text-xs font-semibold shadow-card">
+            <div className="relative flex flex-col p-8 md:p-10 rounded-3xl bg-ink-900 text-white shadow-card">
+              <div className="absolute -top-3 right-8 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white text-ink-900 text-xs font-semibold shadow-card">
                 <Star size={12} fill="currentColor" />
                 Recomendado
               </div>
               
-              <p className="text-xs font-semibold uppercase tracking-wider text-accent-400 mb-3">Plan Scale</p>
+              <p className="text-xs font-semibold uppercase tracking-wider text-brand-300 mb-3">Plan Scale</p>
               <h3 className="display text-3xl mb-2">Escalar volumen</h3>
-              <p className="text-blue-100 mb-8">Para empresas que ya validaron Google Ads y quieren aumentar el alcance.</p>
+              <p className="text-ink-200 mb-8">Para empresas que ya validaron Google Ads y quieren aumentar el alcance.</p>
               
               <ul className="flex-1 space-y-3 mb-8">
                 {[
@@ -216,14 +216,14 @@ export default function GoogleAdsPage() {
               <a
                 href="https://wa.me/5491157482035"
                 target="_blank" rel="noopener noreferrer"
-                className="mt-auto flex items-center justify-center w-full px-5 py-3 rounded-full bg-white text-brand-600 font-medium hover:bg-white/90 transition-colors"
+                className="mt-auto flex items-center justify-center w-full px-5 py-3 rounded-full bg-white text-ink-900 font-medium hover:bg-white/90 transition-colors"
               >
                 Consultar plan
               </a>
             </div>
           </div>
 
-          <p className="mt-8 text-sm text-ink-400 italic text-center">
+          <p className="mt-8 text-sm text-ink-400 text-center">
             Nuestros planes de gestión no incluyen el presupuesto destinado a pauta publicitaria.
           </p>
         </div>
@@ -248,7 +248,7 @@ export default function GoogleAdsPage() {
               ]}
             />
             <div className="mt-10">
-              <a href="https://wa.me/5491157482035" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-brand-500 text-white font-medium hover:bg-brand-600 transition-colors">
+              <a href="https://wa.me/5491157482035" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-ink-900 text-white font-medium hover:bg-ink-700 transition-colors">
                 Consultar por WhatsApp
               </a>
             </div>

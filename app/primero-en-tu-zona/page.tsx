@@ -40,7 +40,7 @@ function LocalMockup() {
         <MapPin className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-8 w-8 text-red-500 fill-red-100 drop-shadow-md" />
       </div>
       <div className="p-4 bg-white border-t border-ink-100 relative z-10 -mt-2 rounded-t-xl">
-        <p className="font-mono text-[10px] uppercase tracking-wider text-ink-400 font-bold mb-1">Patrocinado</p>
+        <p className="text-[10px] uppercase tracking-wider text-ink-400 font-bold mb-1">Patrocinado</p>
         <div className="flex items-center justify-between">
           <div>
             <p className="text-[15px] font-semibold text-ink-900">Tu negocio</p>
@@ -71,7 +71,7 @@ function LocalMockup() {
 function SearchMockup() {
   return (
     <div className="w-full max-w-[340px] rounded-xl border border-ink-100 bg-white p-4 shadow-card">
-      <p className="font-mono text-[10px] uppercase tracking-wider text-ink-400 font-bold mb-1">Patrocinado</p>
+      <p className="text-[10px] uppercase tracking-wider text-ink-400 font-bold mb-1">Patrocinado</p>
       <div className="flex items-center gap-2 mb-1">
         <div className="w-5 h-5 rounded-full bg-ink-100 flex items-center justify-center text-[10px] text-ink-600">🌐</div>
         <div>
@@ -222,7 +222,7 @@ export default function PrimeroEnTuZonaPage() {
       <section className="section overflow-hidden">
         <div className="wrap grid md:grid-cols-2 items-center gap-12 lg:gap-16">
           <div>
-            <p className="font-mono text-xs uppercase tracking-wider text-brand-500 font-bold mb-3">Alcance Local</p>
+            <p className="text-xs uppercase tracking-wider text-brand-500 font-bold mb-3">Alcance Local</p>
             <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl text-ink-900 mb-5">
               Vos elegís el radio.
             </h2>
@@ -243,9 +243,9 @@ export default function PrimeroEnTuZonaPage() {
             <MapPin className="h-12 w-12 text-red-500 fill-red-100 relative z-10 drop-shadow-xl" />
             
             {/* Labels */}
-            <div className="absolute top-[18%] right-[5%] text-[10px] font-mono text-ink-400 bg-white/80 px-1 rounded">5 km</div>
-            <div className="absolute top-[30%] right-[18%] text-[10px] font-mono text-ink-500 bg-white/80 px-1 rounded">3 km</div>
-            <div className="absolute top-[42%] right-[32%] text-[10px] font-mono text-brand-600 font-bold bg-white/80 px-1 rounded">1 km</div>
+            <div className="absolute top-[18%] right-[5%] text-[10px] text-ink-400 bg-white/80 px-1 rounded">5 km</div>
+            <div className="absolute top-[30%] right-[18%] text-[10px] text-ink-500 bg-white/80 px-1 rounded">3 km</div>
+            <div className="absolute top-[42%] right-[32%] text-[10px] text-brand-600 font-bold bg-white/80 px-1 rounded">1 km</div>
           </div>
         </div>
       </section>
@@ -395,14 +395,14 @@ export default function PrimeroEnTuZonaPage() {
             </div>
 
             {/* opción B */}
-            <div className="relative flex flex-col p-8 md:p-10 rounded-3xl bg-brand-500 text-white shadow-card">
-              <div className="absolute -top-3 right-8 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white text-brand-600 text-xs font-semibold shadow-card">
+            <div className="relative flex flex-col p-8 md:p-10 rounded-3xl bg-ink-900 text-white shadow-card">
+              <div className="absolute -top-3 right-8 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white text-ink-900 text-xs font-semibold shadow-card">
                 <Star size={12} fill="currentColor" />
                 Recomendado
               </div>
               
               <h3 className="display text-3xl mb-2">Campaña + landing</h3>
-              <p className="text-blue-100 mb-6 min-h-[40px]">
+              <p className="text-ink-200 mb-6 min-h-[40px]">
                 Aparecés en el mapa y además competís por los primeros lugares del buscador, con una landing hecha para que te contacten.
               </p>
 
@@ -414,7 +414,7 @@ export default function PrimeroEnTuZonaPage() {
               <a
                 href="https://wa.me/5491157482035"
                 target="_blank" rel="noopener noreferrer"
-                className="mt-8 flex items-center justify-center w-full px-5 py-3 rounded-full bg-white text-brand-600 font-medium hover:bg-white/90 transition-colors"
+                className="mt-8 flex items-center justify-center w-full px-5 py-3 rounded-full bg-white text-ink-900 font-medium hover:bg-white/90 transition-colors"
               >
                 Quiero el sistema completo
               </a>
